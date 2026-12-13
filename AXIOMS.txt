@@ -1,0 +1,8 @@
+'BooleanComplexity.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanComplexity.granularitySlack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanComplexity.oddVanish' depends on axioms: [propext, Quot.sound]
+'BooleanComplexity.filter20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanComplexity.tripleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanComplexity.localCost' depends on axioms: [propext, Quot.sound]
+'BooleanComplexity.countAfterRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanComplexity.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
